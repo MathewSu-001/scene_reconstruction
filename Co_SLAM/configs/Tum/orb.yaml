@@ -1,0 +1,33 @@
+inherit_from: configs/Tum/tum.yaml
+mapping:
+  bound: [[-2.,9.],[1.,4.],[-2.,2.]] # [[-5.,5.],[-5.,5.],[-5.,5.]]
+  marching_cubes_bound: [[-2.,9.],[1.,4.],[-2.,2.]] # [[-5.,5.],[-5.,5.],[-5.,5.]]
+  # iters: 500  
+  # cur_frame_iters: 200
+  map_every: 1
+  keyframe_every: 1
+  # n_pixels: 0.6
+
+
+data:
+  datadir: data/ORB2/2fE/2fE4_dc
+  trainskip: 1
+  output: output/ORB2/2fE/2fE4_dc
+  exp_name: demo1
+
+grid:
+  hash_size: 16
+  oneGrid: False
+
+cam:  #intrinsic is different per scene in TUM, this cam does not have distortion
+  H: 480
+  W: 640
+  fx: 383.1
+  fy: 383.1
+  cx: 324.6
+  cy: 240.1
+  crop_edge: 8
+  crop_size: [384,512]
+  png_depth_scale: 1000.
+  near: 0
+  far: 5

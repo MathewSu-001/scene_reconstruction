@@ -1,0 +1,3 @@
+[submodule "external/CuMCubes"]
+	path = external/CuMCubes
+	url = https://github.com/lzhnb/CuMCubes.git
